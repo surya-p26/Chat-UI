@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chat UI</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="chat.css">
+</head>
+<body>
+  <div class="chat-container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <h2>Chats</h2>
+      </div>
+      <div class="contacts">
+        <div class="contact active">
+          <span class="contact-name">Alice</span>
+        </div>
+        <div class="contact">
+          <span class="contact-name">Bob</span>
+        </div>
+        <div class="contact">
+          <span class="contact-name">Charlie</span>
+        </div>
+        <div class="contact">
+          <span class="contact-name">David</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Chat Area -->
+    <main class="chat-area">
+      <div class="chat-header">
+        <h3>Alice</h3>
+      </div>
+      <div class="messages">
+        <div class="message received">
+          <p>Hey! How are you?</p>
+        </div>
+        <div class="message sent">
+          <p>I'm good, thanks! How about you?</p>
+        </div>
+        <div class="message received">
+          <p>Doing great! Are you free this weekend?</p>
+        </div>
+      </div>
+      <div class="chat-input">
+        <input type="text" placeholder="Type a message...">
+        <button>Send</button>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
